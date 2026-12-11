@@ -1,0 +1,68 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+auth.json
+tokens.json
+
+# Local AI agent configuration
+.codex/
+.agents/
+config.toml
+config.local.*
+*.local.toml
+*.local.json
+*.local.yaml
+*.local.yml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+tmp/
+.cache/
+
+# IDE and editor files
+.idea/
+.vscode/
+.history/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python dependencies and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node.js dependencies
+node_modules/
+.npm/
+
+# Generated reports and artifacts
+reports/
+artifacts/
+playwright-report/
+test-results/
+coverage/
+
+# Keep sanitized configuration examples
+!config/*.example.*
+!config/*.template.*
